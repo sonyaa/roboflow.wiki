@@ -6,4 +6,4 @@
  * Beginner: collapse conditions
  * Advanced: allow disconnecting/rearranging/adding conditions
  * Expert: textual programs 
-* Combine with trigger-action programming (for example, "If <voice command> then <do action>")
+* Combine with trigger-action programming (for example, "If [voice command] then [do action]")
