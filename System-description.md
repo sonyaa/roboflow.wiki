@@ -9,3 +9,15 @@ The main source code folder is `app/elements`, with the majority of things going
 
 ### Backend
 To get a list of saved Manipulations/Locations/Head Steps/Saved Procedures, to check preconditions and to execute steps, the frontend calls various services (the exception is the execution of Saved Procedures, which is not actually supported yet, but is very easy to do: see [Issue](https://github.com/sonyaa/roboflow/issues/2)). The service to get the list of Saved Procedures is in this repository (see directories `nodes`, `launch`, `srv`), the other services are in their respective repositories: Manipulation and Head Step is in [Pr2_pbd_app](https://github.com/sonyaa/pr2_pbd_app), Location is in [rws_pr2_navigation](https://github.com/hcrlab/rws_pr2_navigation).
+
+
+### What works
+* Creating/editing programs
+* Saving/loading programs (Note: editing loaded programs and re-saving them sometimes results in a bug (see [Issue](https://github.com/sonyaa/roboflow/issues/3))
+* Executing programs that only have head steps
+
+### What doesn't 
+* Executing programs with manipulation steps ([Issue](https://github.com/sonyaa/roboflow/issues/1))
+* Executing programs with saved procedures ([Issue](https://github.com/sonyaa/roboflow/issues/2))
+* Executing programs with navigation (actually, this should work, it's just not tested)
+* Setting object similarity threshold ([Issue](https://github.com/sonyaa/roboflow/issues/5))
